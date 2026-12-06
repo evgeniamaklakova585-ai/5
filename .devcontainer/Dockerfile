@@ -1,4 +1,7 @@
-FROM mcr.microsoft.com/devcontainers/python:3.11-bullseye
+FROM mcr.microsoft.com/devcontainers/python:3.11-bookworm
+
+# Удаляем проблемный репозиторий Yarn
+RUN rm -f /etc/apt/sources.list.d/yarn.list
 
 # Устанавливаем Java (для Spark) и PostgreSQL (для базы данных)
 RUN apt-get update && export DEBIAN_FRONTEND=noninteractive \
