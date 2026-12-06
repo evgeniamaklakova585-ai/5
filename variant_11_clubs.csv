@@ -1,0 +1,21 @@
+club_id,club_name,country,league
+1,Club_0,France,Bundesliga
+2,Club_1,Italy,La Liga
+3,Club_2,Germany,Ligue 1
+4,Club_3,France,La Liga
+5,Club_4,Italy,Ligue 1
+6,Club_5,England,Bundesliga
+7,Club_6,France,La Liga
+8,Club_7,England,Ligue 1
+9,Club_8,France,Ligue 1
+10,Club_9,England,Ligue 1
+11,Club_10,Spain,Serie A
+12,Club_11,Italy,La Liga
+13,Club_12,France,Premier
+14,Club_13,Germany,La Liga
+15,Club_14,Italy,La Liga
+16,Club_15,Italy,La Liga
+17,Club_16,Germany,Bundesliga
+18,Club_17,Spain,Ligue 1
+19,Club_18,France,Premier
+20,Club_19,Spain,Serie A
